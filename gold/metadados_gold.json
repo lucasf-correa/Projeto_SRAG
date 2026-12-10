@@ -1,0 +1,20 @@
+{
+  "completo": true,
+  "gerado_em": "2026-12-07T18:55:58.936736+00:00",
+  "silver_manifest_sha256": "4deeaef373a6bd7f92186b3b6af6378295729601897d93a0164cc27ee359ad3b",
+  "total_registros": 4703866,
+  "arquivos": {
+    "registros_por_ano.csv": "daa999e372984339e8597c7b03f6eaff44c493fb27ca064ab5fc10df98a7119d",
+    "registros_por_mes.csv": "3bf5f4927bc9a7ee5836a5a48e85e4e4e2e6abe70d4b5e0b68cf3094ed720666",
+    "registros_por_uf.csv": "daa999e372984339e8597c7b03f6eaff44c493fb27ca064ab5fc10df98a7119d",
+    "registros_por_sexo.csv": "daa999e372984339e8597c7b03f6eaff44c493fb27ca064ab5fc10df98a7119d",
+    "registros_por_faixa_etaria.csv": "daa999e372984339e8597c7b03f6eaff44c493fb27ca064ab5fc10df98a7119d",
+    "registros_por_raca.csv": "569d2ba9b24b62e6e64aa5fbb3af83a727e17174afa79df65bce72eb2adc0f80",
+    "internacoes_uti.csv": "6436544f400b5d4951e7df64f65d74117a49d1cbfe7bd5bcfbf6862362291a4c",
+    "desfechos.csv": "2108b7a3f14c9982e8d08692d7b6156e902588aa918dbad1d87b5717ee7a3844",
+    "obitos_por_ano.csv": "a63a0cd8cfe835938b55438edde74564f92ee74221504ceaf35d1b2fee26552b",
+    "sintomas_frequencia.csv": "14461d123bdff5485a983183a76c485b6def7a1d076de9d84aa68020e5cc8c52",
+    "preenchimento_variaveis.csv": "46a201354067fd5e8add2666e3e6c48157039ec7bc64e1dc78c45e11c8650bc4"
+  },
+  "metrica": "Contagem de registros; não incidência. Óbitos: EVOLUCAO=2; sintomas: código 1; qualidade: preenchimento válido."
+}
